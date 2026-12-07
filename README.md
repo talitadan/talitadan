@@ -27,8 +27,9 @@ Now I'm moving into **data science and machine learning**: going from dashboards
 | Project | What it shows |
 |---|---|
 | [**King County House Prices**](https://github.com/talitadan/king-county-house-prices) | Regression on 21,613 house sales (Linear, Ridge, Lasso). Feature engineering took test R² from 0.50 to 0.89 and cut RMSE by 53%. Every result is checked with bootstrap confidence intervals, VIF, Breusch-Pagan and prediction intervals validated on held-out data, ending in a recommendation on where the model can and can't be trusted. |
+| [**SMS Spam Classifier**](https://github.com/talitadan/spam-classifier) | Text classification (NLP) on 5,171 unique messages: bag-of-words and TF-IDF with decision tree, Naive Bayes and logistic regression. Duplicates removed to avoid leakage, decision threshold chosen from the cost of each error (0 real messages flagged on test, 89% of spam caught), with bootstrap and Wilson intervals and McNemar's test to keep the comparison honest. |
 
-Coming next from the bootcamp: a spam email classifier (NLP), time-series forecasting and an end-to-end capstone pipeline.
+Coming next from the bootcamp: time-series forecasting and an end-to-end capstone pipeline.
 
 ---
 
